@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1000">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#efe4d9"/>
+      <stop offset="1" stop-color="#d8b9a9"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#a96f48"/>
+      <stop offset=".2" stop-color="#e5bd83"/>
+      <stop offset=".52" stop-color="#f3d9a8"/>
+      <stop offset=".82" stop-color="#c48b5d"/>
+      <stop offset="1" stop-color="#8f593f"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#9b7049"/>
+      <stop offset=".5" stop-color="#d3ad77"/>
+      <stop offset="1" stop-color="#8e6545"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-30%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+  <ellipse cx="455" cy="824" rx="206" ry="46" fill="#6c4938" opacity=".2" filter="url(#shadow)"/>
+  <path d="M224 776h453l-56 54H280z" fill="#dec7b5"/>
+  <g>
+    <path d="M386 296h138v104H386z" fill="url(#glass)"/>
+    <path d="M409 245h92v68h-92z" fill="url(#cap)"/>
+    <path d="M397 389h116c71 0 110 48 110 119v227c0 37-29 66-66 66H353c-37 0-66-29-66-66V508c0-71 39-119 110-119Z" fill="url(#glass)" stroke="#f4dfbd" stroke-opacity=".74" stroke-width="5"/>
+    <path d="M329 512c0-47 23-78 64-88v331h-28c-20 0-36-16-36-36z" fill="#fff4df" opacity=".28"/>
+    <path d="M529 432h13c35 0 56 28 56 69v216c0 19-11 35-29 41z" fill="#774832" opacity=".16"/>
+    <rect x="344" y="546" width="178" height="127" rx="2" fill="#f4e7d5" opacity=".94"/>
+    <text x="433" y="581" text-anchor="middle" fill="#765443" font-family="Georgia,serif" font-size="18" letter-spacing="5">MATELOR</text>
+    <text x="433" y="617" text-anchor="middle" fill="#4e3931" font-family="Georgia,serif" font-size="24" letter-spacing="2">ESSENCE AUBE</text>
+    <text x="433" y="646" text-anchor="middle" fill="#8e7462" font-family="Arial,sans-serif" font-size="11" letter-spacing="4">EAU DE PARFUM</text>
+  </g>
+  <path d="M147 483c71-83 119-132 185-162m-156 202c40-72 72-118 117-155" fill="none" stroke="#a47a60" stroke-linecap="round" stroke-width="5" opacity=".42"/>
+  <ellipse cx="164" cy="475" rx="24" ry="68" fill="#9eaa83" opacity=".56" transform="rotate(-42 164 475)"/>
+  <ellipse cx="213" cy="421" rx="21" ry="60" fill="#b5b58e" opacity=".62" transform="rotate(34 213 421)"/>
+</svg>
